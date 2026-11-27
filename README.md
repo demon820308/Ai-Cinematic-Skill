@@ -159,8 +159,32 @@ git clone https://github.com/demon820308/Ai-Cinematic-Skill.git
 | 拍硬核格斗不变成慢动作体操 | `按 Seedance 2.5 几何直出法编排这场打斗` | 零武术黑话、全正向几何、三重打击锚点、紧景命中插入与 `FIGHT STYLE LOCK` |
 | 多图同框防串风海报/首帧 | `用 Seedance 2.5 定格抽帧法写一条 4 秒海报词` | 按 `FORMAT / REFERENCES / THE FROZEN INSTANT` 三段式输出定格抽帧提示词 |
 | 锁死极端多人/奇特姿态 | `给我生成 @staging_ 彩色线稿站位图词和防渗色挂载块` | 分两步输出细线轮廓生图词与零图形词正向挂载 Connector |
+| 生成无断脖幽灵模特三视图 | `按幽灵模特无头三视图规范写这个角色的设定图提示词` | 输出无分割线无缝灰底、平视唯一人脸、中空闭合领口（无头无脖）与背面发型的散文生图词 |
 | 废片返修不破坏已生效部分 | `只定位翻车根因，给单变量最小替换补丁` | 对照 15 类翻车库与止损阶梯，一次只改 1 个变量并附迭代日志 |
 | 只要干净成词省阅读时间 | `只交付最终可复制英文提示词，不解释原理` | 静默完成自检，仅输出即拷即用的提示词区块 |
+
+---
+
+## 幽灵模特无头三视图资产示例（Hell-Grind × Lira-NoHead）
+
+为了彻底解决视频模型在远景偷读全身小脸导致“切几镜就变脸”，以及传统“砍头”提示词容易长出断脖残端的问题，本 Skill 在 [06_Hell-Grind长片管线与资产构建.md](references/06_Hell-Grind长片管线与资产构建.md) 中吸收了 **Lira-NoHead 幽灵模特（Ghost-Mannequin）三视图规范** 与 **`CHANGE / PRESERVE EXACTLY` 外科点修三段式**：
+
+- **左格（唯一人脸锚点）**：正视平视证件照级特写，全表仅此一张可读人脸；
+- **中格（隐形穿衣幽灵模特）**：约 `3/4` 格高、领口保持闭合环形且内侧带柔和阴影，**无头、无颈、无头发**，袖口自然露出双手，仅负责锁定身材比例与全套穿搭；
+- **右格（背面全身）**：保留背面头部以记录完整发型轮廓；三格同站一面无缝 `#8a8a8a` 中性灰底地面，无竖分割线。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/demo-nohead-char-1.webp" alt="男性角色幽灵模特无头三视图示例（细丝框眼镜 + 深藏青罗纹毛衣）" width="100%" /><br/>
+      <sub>示例 1：男性角色三视图（平视正脸 + 中空闭合领口 + 背面短发）</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/demo-nohead-char-2.webp" alt="女性角色幽灵模特无头三视图示例（浅灰大衣 + 燕麦色针织内搭）" width="100%" /><br/>
+      <sub>示例 2：女性角色三视图（平视正脸 + 中空闭合翻领 + 背面齐肩直发）</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -180,7 +204,9 @@ Ai-Cinematic-Skill/
 │   ├── hero-cover.jpg                        # 仓库头图（电影调色台 + 变形宽银幕 + 60/30/10 + FOV 光学）
 │   ├── pain-points-zh.svg                    # 4 大“AI 假感”痛点 vs 电影级解法对比图
 │   ├── twin-skill-workflow-zh.svg            # 双 Skill 工业化协作流（2→1→2 / 1→2 / 翻车闭环）
-│   └── cinematic-layers-zh.svg               # 按需渐进加载 4 大电影感增强引擎总览图
+│   ├── cinematic-layers-zh.svg               # 按需渐进加载 4 大电影感增强引擎总览图
+│   ├── demo-nohead-char-1.webp               # 幽灵模特无头三视图示例 1（男性角色）
+│   └── demo-nohead-char-2.webp               # 幽灵模特无头三视图示例 2（女性角色）
 ├── references/                               # 7 份按需加载的专业规则库
 │   ├── 01_戏剧结构与深度表演.md                # 5 要素因果链审计 / 共享方向+个人燃料 / Meisner 5 支柱 / 表演母版 / ACTING TASK / 0–5 自检尺
 │   ├── 02_FACS微表情与声画节奏.md             # FACS Action Units / 复合微表情 / 喉呼吸微节拍 / 先配音再对口型 / 短句防喃喃
