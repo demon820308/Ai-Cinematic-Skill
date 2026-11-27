@@ -209,7 +209,7 @@ Ai-Cinematic-Skill/
 │   └── demo-nohead-char-2.webp               # 幽灵模特无头三视图示例 2（女性角色）
 ├── references/                               # 7 份按需加载的专业规则库
 │   ├── 01_戏剧结构与深度表演.md                # 5 要素因果链审计 / 共享方向+个人燃料 / Meisner 5 支柱 / 表演母版 / ACTING TASK / 0–5 自检尺
-│   ├── 02_FACS微表情与声画节奏.md             # FACS Action Units / 复合微表情 / 喉呼吸微节拍 / 先配音再对口型 / 短句防喃喃
+│   ├── 02_FACS微表情与声画节奏.md             # FACS Action Units / 复合微表情 / 喉呼吸微节拍 / 先配音再对口型 / 短句防喃喃 / 三类物理音效声画同步
 │   ├── 03_电影摄影焦段与情绪运镜.md             # 9 档离散 FOV 度数 / 内容-视角对齐 / 情绪同步运镜 / 微移厘米校验 / @Video 能力边界
 │   ├── 04_布光调色与变形宽银幕质感.md           # 60/30/10 光色配额 / 逆光优先级锁定 / 变形宽银幕视觉实证 / 拍二对比 / 去塑料材质与禁用词表
 │   ├── 05_动作格斗与物理因果锁.md             # 施力物理因果链 / 格斗双路线 / 零黑话三重打击锚点 / P1–P6 战法 / 追逐套件 / 巨物 Size-Ref 锁
@@ -227,4 +227,5 @@ Ai-Cinematic-Skill/
 ## 版本说明与方法论来源
 
 - **V1.0**：完成进阶电影感与重度制作增强闭环，覆盖戏剧 5 要素审计、Meisner 表演母版与 `ACTING TASK`、FACS 肌肉编码与先配音对口型、离散 FOV 与情绪运镜、变形宽银幕实证与 60/30/10 光色配额、格斗双路线与物理因果链、Hell-Grind 长片资产法（灰底无头表/360° 视频角色表/多图定格视频抽帧/`@staging_` 三层防渗色）及 Seedance 15 类翻车急救与止损阶梯。
+- **V1.1**：在 `02_FACS微表情与声画节奏.md` 新增「物理音效三类声画同步法则（瞬态接触音、持续/周期过程音、环境底噪/画外音及跨栏同序）」，与对白/口型预算闭环，根治音画联合生成中的音效抢跑与错拍。
 - **方法论来源**：核心工业规则提炼与工程化重构自 Higgsfield 官方开源电影《Hell Grind》生产简报、**[yoyo-lira（Lira-NoHead 幽灵模特无头生图/外科修图体系）](https://github.com/demon820308/yoyo-lira)**、CINEDANCE 导演系统、Acting System（Meisner & FACS）、Tigran 表演与彩色线稿站位法、Anamorphic Look 光学规范、Fight Scene 动作几何系统、Passport Rush / Below the Surface / Video-as-Image 官方实战拆解及社区验证的 Seedance 故障库，剔除平台耦合冗余并与 [Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking) 形成互补双 Skill 体系。
