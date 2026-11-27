@@ -53,7 +53,7 @@ Seedance 对英文一词多义极其敏感，极易取到你意想不到的第�
 | **10** | **隔空比划道具不变（如拧瓶盖/撕袋子袋口纹丝不动）** | 只写了动词 `tears open`，没写材料受力与形变机制 | 写全 5 步因果链（初始密封态 → 辅助锚手捏住哪 → 施力方向 → 包装起皱撕裂反馈 → 露出内容物），或拆成“未开+声+已开”。 |
 | **11** | **单人特写/群戏长出“幽灵第三只手”** | 手部是最容易失去归属的小物件；连单人开锁特写都会多出一只手！ | ① 群戏锁定人数与左到右座次，同镜最多 2 人动手其余旁观；② **单人手部特写也必须写人头与袖口入口计数锁**：`"There are only two hands in frame, both belonging to the same person: left hand from left sleeve, right hand from right sleeve, entering from bottom of frame."` |
 | **12** | **复合运镜抖成帕金森** | 同时推+升+摇+变焦超出追踪能力 | 单镜只留 1 个主导运动，或分段写出时序（`rises 0–3s, holds, pushes in 4–8s`）。 |
-| **13** | **推门/走廊/绕家具穿模走错向** | 参考图未交待该角落几何，模型脑补出错 | 用相机视角写死障碍物前后关系（`couch sits between character and camera`）与明确左右移动向量，加 `GEO SPATIAL LAYOUT`。 |
+| **13** | **推门/走廊/绕家具穿模走错向，或把手留在转轴侧、门从反侧打开** | 参考图未交待角落几何，或参考图锁定了把手像素但提示词未锁合页侧与内外摆向，模型随机猜反 | 用相机视角写死障碍物前后关系（`couch sits between character and camera`）、明确左右移动向量与 `GEO SPATIAL LAYOUT`；涉及开关门窗时，顺着参考图把手侧写死**对侧合页 + 把手开口边 + 室内/室外摆向**，禁用无方向被动态。 |
 | **14** | **走路滑步 / 并肩走走丢 / 切镜步速脱节** | 行走是周期性物理约束，模型常做“悬浮平移”；切镜各猜各的机速 | ① 写死步态物理：`heel lands first, strict left-right alternation, one foot always on ground`；② 并肩同行加锁：`shoulder to shoulder, on one depth line, both heads same size`；③ 阶梯入画必须写清存在梯口且持续 2–3s 逐步升起（防模型把楼梯抹平变实体墙）；④ **跨镜统一速度写绝对值**（每镜都逐字写 `tracks at a steady 5 km/h, 2 m away`，不写“同上一镜速度”）。 |
 | **15** | **动作/打斗分开生成剪起来像幻灯片顿挫** | 独立生成的每段都会重新猜站姿与发力节奏，接口处身体自动复位归零 | ① 用尾帧接首帧时，**必须截在发力/位移中段（mid-move）跨切**，不要截在收招停稳处；② 核心连招争取单镜内分秒一气呵成；③ 跨剪辑点多插手/脚/腰局部紧景特写遮盖位移差。 |
 

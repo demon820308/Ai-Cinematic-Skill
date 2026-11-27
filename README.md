@@ -228,4 +228,5 @@ Ai-Cinematic-Skill/
 
 - **V1.0**：完成进阶电影感与重度制作增强闭环，覆盖戏剧 5 要素审计、Meisner 表演母版与 `ACTING TASK`、FACS 肌肉编码与先配音对口型、离散 FOV 与情绪运镜、变形宽银幕实证与 60/30/10 光色配额、格斗双路线与物理因果链、Hell-Grind 长片资产法（灰底无头表/360° 视频角色表/多图定格视频抽帧/`@staging_` 三层防渗色）及 Seedance 15 类翻车急救与止损阶梯。
 - **V1.1**：在 `02_FACS微表情与声画节奏.md` 新增「物理音效三类声画同步法则（瞬态接触音、持续/周期过程音、环境底噪/画外音及跨栏同序）」，与对白/口型预算闭环，根治音画联合生成中的音效抢跑与错拍。
+- **V1.2**：在 `05_动作格斗与物理因果锁.md`、`07_Seedance硬核引擎规则与15类翻车急救.md`（#13）与 `高阶排错与长片资产自检表.md` 补入定轴铰接件（门窗/抽屉/箱盖）的转轴-把手对侧锁与反侧开门翻车处方，与 `Ai-Video-Blocking` V1.4 联动闭环。
 - **方法论来源**：核心工业规则提炼与工程化重构自 Higgsfield 官方开源电影《Hell Grind》生产简报、**[yoyo-lira（Lira-NoHead 幽灵模特无头生图/外科修图体系）](https://github.com/demon820308/yoyo-lira)**、CINEDANCE 导演系统、Acting System（Meisner & FACS）、Tigran 表演与彩色线稿站位法、Anamorphic Look 光学规范、Fight Scene 动作几何系统、Passport Rush / Below the Surface / Video-as-Image 官方实战拆解及社区验证的 Seedance 故障库，剔除平台耦合冗余并与 [Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking) 形成互补双 Skill 体系。
