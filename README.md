@@ -167,7 +167,7 @@ git clone https://github.com/demon820308/Ai-Cinematic-Skill.git
 
 ## 幽灵模特无头三视图资产示例（Hell-Grind × Lira-NoHead）
 
-为了彻底解决视频模型在远景偷读全身小脸导致“切几镜就变脸”，以及传统“砍头”提示词容易长出断脖残端的问题，本 Skill 在 [06_Hell-Grind长片管线与资产构建.md](references/06_Hell-Grind长片管线与资产构建.md) 中吸收了 **Lira-NoHead 幽灵模特（Ghost-Mannequin）三视图规范** 与 **`CHANGE / PRESERVE EXACTLY` 外科点修三段式**：
+为了彻底解决视频模型在远景偷读全身小脸导致“切几镜就变脸”，以及传统“砍头”提示词容易长出断脖残端的问题，本 Skill 在 [06_Hell-Grind长片管线与资产构建.md](references/06_Hell-Grind长片管线与资产构建.md) 中吸收了开源生图/修图 Skill **[yoyo-lira（Lira-NoHead 幽灵模特无头变体）](https://github.com/demon820308/yoyo-lira)** 的三视图规范与 **`CHANGE / PRESERVE EXACTLY` 外科点修三段式**：
 
 - **左格（唯一人脸锚点）**：正视平视证件照级特写，全表仅此一张可读人脸；
 - **中格（隐形穿衣幽灵模特）**：约 `3/4` 格高、领口保持闭合环形且内侧带柔和阴影，**无头、无颈、无头发**，袖口自然露出双手，仅负责锁定身材比例与全套穿搭；
@@ -227,4 +227,4 @@ Ai-Cinematic-Skill/
 ## 版本说明与方法论来源
 
 - **V1.0**：完成进阶电影感与重度制作增强闭环，覆盖戏剧 5 要素审计、Meisner 表演母版与 `ACTING TASK`、FACS 肌肉编码与先配音对口型、离散 FOV 与情绪运镜、变形宽银幕实证与 60/30/10 光色配额、格斗双路线与物理因果链、Hell-Grind 长片资产法（灰底无头表/360° 视频角色表/多图定格视频抽帧/`@staging_` 三层防渗色）及 Seedance 15 类翻车急救与止损阶梯。
-- **方法论来源**：核心工业规则提炼与工程化重构自 Higgsfield 官方开源电影《Hell Grind》生产简报、CINEDANCE 导演系统、Acting System（Meisner & FACS）、Tigran 表演与彩色线稿站位法、Anamorphic Look 光学规范、Fight Scene 动作几何系统、Passport Rush / Below the Surface / Video-as-Image 官方实战拆解及社区验证的 Seedance 故障库，剔除平台耦合冗余并与 [Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking) 形成互补双 Skill 体系。
+- **方法论来源**：核心工业规则提炼与工程化重构自 Higgsfield 官方开源电影《Hell Grind》生产简报、**[yoyo-lira（Lira-NoHead 幽灵模特无头生图/外科修图体系）](https://github.com/demon820308/yoyo-lira)**、CINEDANCE 导演系统、Acting System（Meisner & FACS）、Tigran 表演与彩色线稿站位法、Anamorphic Look 光学规范、Fight Scene 动作几何系统、Passport Rush / Below the Surface / Video-as-Image 官方实战拆解及社区验证的 Seedance 故障库，剔除平台耦合冗余并与 [Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking) 形成互补双 Skill 体系。
