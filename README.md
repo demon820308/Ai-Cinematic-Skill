@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero-cover.jpg" alt="Ai-Cinematic-Skill 进阶电影感与重度制作导演增强 Skill" width="100%" />
+</p>
+
 <h1 align="center">Ai-Cinematic-Skill</h1>
 
 <p align="center">
@@ -24,6 +28,10 @@
 ## 为什么需要这个 Skill？
 
 当你在 [Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking) 中解决了空间地标、180° 轴线与左右手连续性之后，进入电影感短片、动作戏或长片制作时，往往会撞上第二堵高墙——**画面不穿帮了，但看起来依然像“AI 生成的”**：
+
+<p align="center">
+  <img src="assets/pain-points-zh.svg" alt="普通 AI 视频 4 大假感痛点 vs Ai-Cinematic-Skill 电影级解法" width="100%" />
+</p>
 
 | 高频“AI 假感”痛点 | 普通提示词为什么解决不了 | `Ai-Cinematic-Skill` 的专业解法 |
 | :--- | :--- | :--- |
@@ -67,14 +75,9 @@
 | **核心解决** | **防穿帮**（谁在哪、看哪、用哪只手、走什么路、180° 轴线、首帧验收） | **去假感 & 稳长片**（真演技、电影光学、硬物理打斗、长片资产、15 类疑难急救） |
 | **标准产出** | 地标表、俯视站位、左右手换算、首帧词、Seedance 2.5 / MiniMax H3 标准词 | 剧本审计、表演母版/FACS、FOV/60-30-10/变形宽银幕锁、动作分拍、Hell-Grind 区块词与翻车处方 |
 
-```mermaid
-flowchart LR
-    A["想法 / 剧本"] --> B["Ai-Cinematic-Skill<br/>拍前 5 要素审计 & 表演母版 / 资产锁"]
-    B --> C["Ai-Video-Blocking<br/>空间地标 / 走位 / 180°轴线 / 左右手 / 首帧验收"]
-    C --> D["Ai-Cinematic-Skill<br/>FOV 光学 / 60-30-10 光色 / 动作物理 / 重度区块词"]
-    D --> E["Seedance 2.5 / 视频平台出片"]
-    E -->|"15 类疑难翻车 / 逐帧返修"| F["Ai-Cinematic-Skill<br/>Take 五裁决 & 单变量止损急救"]
-```
+<p align="center">
+  <img src="assets/twin-skill-workflow-zh.svg" alt="双 Skill 工业化协作流（2→1→2 三明治 / 1→2 单场升格 / 15 类翻车单变量返修）" width="100%" />
+</p>
 
 - **方式 1（长片/精品三明治 `2 → 1 → 2`）**：先用本 Skill 审剧本、定表演母版与资产 → 再用 **[Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking)** 排空间与轴线 → 最后用本 Skill 注入光学/表演/物理并排错。
 - **方式 2（单场升格 `1 → 2`）**：已用 **[Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking)** 排好不穿帮调度，直接把结果喂给本 Skill 做电影感与演技升格。
@@ -165,10 +168,19 @@ git clone https://github.com/demon820308/Ai-Cinematic-Skill.git
 
 采用三层渐进披露（Progressive Disclosure）结构，平时仅加载轻量主路由 `SKILL.md`，按任务场景按需读取对应的 `references/` 与 `templates/`：
 
+<p align="center">
+  <img src="assets/cinematic-layers-zh.svg" alt="按需渐进加载：4 大电影感增强引擎（7 份规则库 + 4 份即用模板）" width="100%" />
+</p>
+
 ```text
 Ai-Cinematic-Skill/
 ├── SKILL.md                                  # 核心调度路由、双 Skill 串联协议、7 条导演铁律与交付自检
 ├── README.md                                 # 本说明文档
+├── assets/                                   # README 展示素材
+│   ├── hero-cover.jpg                        # 仓库头图（电影调色台 + 变形宽银幕 + 60/30/10 + FOV 光学）
+│   ├── pain-points-zh.svg                    # 4 大“AI 假感”痛点 vs 电影级解法对比图
+│   ├── twin-skill-workflow-zh.svg            # 双 Skill 工业化协作流（2→1→2 / 1→2 / 翻车闭环）
+│   └── cinematic-layers-zh.svg               # 按需渐进加载 4 大电影感增强引擎总览图
 ├── references/                               # 7 份按需加载的专业规则库
 │   ├── 01_戏剧结构与深度表演.md                # 5 要素因果链审计 / 共享方向+个人燃料 / Meisner 5 支柱 / 表演母版 / ACTING TASK / 0–5 自检尺
 │   ├── 02_FACS微表情与声画节奏.md             # FACS Action Units / 复合微表情 / 喉呼吸微节拍 / 先配音再对口型 / 短句防喃喃

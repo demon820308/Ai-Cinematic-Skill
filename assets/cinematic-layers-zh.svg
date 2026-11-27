@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 284" width="960" height="284">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1320"/>
+      <stop offset="100%" stop-color="#141c2b"/>
+    </linearGradient>
+    <style>
+      .font { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .h { font-size: 15px; font-weight: 700; fill: #f8fafc; }
+      .cardH { font-size: 14px; font-weight: 700; fill: #f8fafc; }
+      .item { font-size: 12px; fill: #cbd5e1; }
+      .tag { font-size: 11px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="960" height="284" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="282" rx="15" fill="none" stroke="#243045" stroke-width="1.5"/>
+
+  <text x="480" y="34" text-anchor="middle" class="font h">按需渐进加载：4 大电影感增强引擎（7 份规则库 + 4 份即用模板）</text>
+
+  <!-- Pillar 1 -->
+  <rect x="28" y="54" width="216" height="206" rx="12" fill="#182234" stroke="#a855f7" stroke-width="1.3"/>
+  <rect x="44" y="68" width="96" height="22" rx="5" fill="#2e1065"/>
+  <text x="92" y="83" text-anchor="middle" class="font tag" style="fill:#d8b4fe;">01 · 02 表演层</text>
+  <text x="44" y="114" class="font cardH">深度表演与潜台词</text>
+  <text x="44" y="138" class="font item">• 剧本 5 要素因果链审计</text>
+  <text x="44" y="158" class="font item">• Meisner 行为≠情绪 + 5 支柱</text>
+  <text x="44" y="178" class="font item">• 表演母版 + ACTING TASK</text>
+  <text x="44" y="198" class="font item">• FACS 肌肉编码 + 呼吸微节拍</text>
+  <text x="44" y="218" class="font item">• 先配音对口型 + 短句防喃喃</text>
+  <text x="44" y="238" class="font item">• 群戏 0.3–0.5s 错峰反应波</text>
+
+  <!-- Pillar 2 -->
+  <rect x="258" y="54" width="216" height="206" rx="12" fill="#182234" stroke="#38bdf8" stroke-width="1.3"/>
+  <rect x="274" y="68" width="96" height="22" rx="5" fill="#082f49"/>
+  <text x="322" y="83" text-anchor="middle" class="font tag" style="fill:#7dd3fc;">03 · 04 光学层</text>
+  <text x="274" y="114" class="font cardH">电影摄影与光色美学</text>
+  <text x="274" y="138" class="font item">• 9 档离散 FOV 与物理距离</text>
+  <text x="274" y="158" class="font item">• 7 类情绪同步运镜处方</text>
+  <text x="274" y="178" class="font item">• 双对比切镜与微移厘米校验</text>
+  <text x="274" y="198" class="font item">• 60/30/10 光色配额与逆光锁</text>
+  <text x="274" y="218" class="font item">• 变形宽银幕椭圆散景+拉丝</text>
+  <text x="274" y="238" class="font item">• 拍二动画对比 + 去塑料材质</text>
+
+  <!-- Pillar 3 -->
+  <rect x="488" y="54" width="216" height="206" rx="12" fill="#182234" stroke="#f59e0b" stroke-width="1.3"/>
+  <rect x="504" y="68" width="96" height="22" rx="5" fill="#451a03"/>
+  <text x="552" y="83" text-anchor="middle" class="font tag" style="fill:#fcd34d;">05 动作物理层</text>
+  <text x="504" y="114" class="font cardH">格斗追逐与物理锁死</text>
+  <text x="504" y="138" class="font item">• 避撞剪辑 vs 几何直出双路线</text>
+  <text x="504" y="158" class="font item">• 零黑话三重打击锚点与向量</text>
+  <text x="504" y="178" class="font item">• 截拳道/咏春 P1–P6 战法</text>
+  <text x="504" y="198" class="font item">• 5 步道具操作因果链</text>
+  <text x="504" y="218" class="font item">• 追逐高速三件套（禁 fast）</text>
+  <text x="504" y="238" class="font item">• 巨兽 Size-Ref 与宁小勿大锁</text>
+
+  <!-- Pillar 4 -->
+  <rect x="718" y="54" width="214" height="206" rx="12" fill="#182234" stroke="#34d399" stroke-width="1.3"/>
+  <rect x="734" y="68" width="96" height="22" rx="5" fill="#064e3b"/>
+  <text x="782" y="83" text-anchor="middle" class="font tag" style="fill:#6ee7b7;">06 · 07 工业层</text>
+  <text x="734" y="114" class="font cardH">长片管线与翻车急救</text>
+  <text x="734" y="138" class="font item">• 灰底无头表 + 蒙版点修法</text>
+  <text x="734" y="158" class="font item">• 360° 视频表 + 4s 定格抽帧</text>
+  <text x="734" y="178" class="font item">• @staging_ 线稿三层防渗色</text>
+  <text x="734" y="198" class="font item">• GEO 纯地图 + 1s 广角定场</text>
+  <text x="734" y="218" class="font item">• Seedance 15 类翻车处方库</text>
+  <text x="734" y="238" class="font item">• Take 五裁决与 4 级止损阶梯</text>
+</svg>

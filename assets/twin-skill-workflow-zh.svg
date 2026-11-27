@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1320"/>
+      <stop offset="100%" stop-color="#141c2b"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c084fc"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .font { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .h { font-size: 16px; font-weight: 700; fill: #f8fafc; }
+      .title { font-size: 15px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 12px; fill: #cbd5e1; }
+      .pill { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .pillW { font-size: 11px; font-weight: 700; fill: #ffffff; }
+      .loop { font-size: 12px; font-weight: 600; fill: #fbbf24; }
+    </style>
+  </defs>
+
+  <rect width="960" height="470" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="468" rx="15" fill="none" stroke="#243045" stroke-width="1.5"/>
+
+  <text x="480" y="34" text-anchor="middle" class="font h">双 Skill 工业化协作流（2 → 1 → 2 三明治｜也可单场 1 → 2 或独立调用）</text>
+
+  <!-- Stage 1: Ai-Cinematic-Skill Pre-prod -->
+  <rect x="44" y="54" width="792" height="74" rx="12" fill="#182234" stroke="#a855f7" stroke-width="1.5"/>
+  <rect x="60" y="75" width="136" height="32" rx="8" fill="url(#purpleGrad)"/>
+  <text x="128" y="96" text-anchor="middle" class="font pillW">Ai-Cinematic-Skill</text>
+  <text x="214" y="85" class="font title">① 开机前定魂与锁资产（长片/精品可选前置）</text>
+  <text x="214" y="108" class="font sub">剧本 5 要素冲突审计 · 150–220 词表演母版与锁定声线 · 灰底无头三视图 / 360° 视频表 / 3/4 场景底图</text>
+
+  <line x1="440" y1="128" x2="440" y2="156" stroke="#c084fc" stroke-width="2" marker-end="url(#arrowPurple)"/>
+
+  <!-- Stage 2: Ai-Video-Blocking -->
+  <rect x="44" y="160" width="792" height="74" rx="12" fill="#182234" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="60" y="181" width="136" height="32" rx="8" fill="url(#cyanGrad)"/>
+  <text x="128" y="202" text-anchor="middle" class="font pill">Ai-Video-Blocking</text>
+  <text x="214" y="191" class="font title">② 空间调度与防穿帮骨架（锁定谁在哪、看哪、用哪只手）</text>
+  <text x="214" y="214" class="font sub">场景地标坐标 · 站位走位路线 · 180° 轴线与正反打 · 人物左右手 ↔ 画面左右换算 · 首帧看图验收</text>
+
+  <line x1="440" y1="234" x2="440" y2="262" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <!-- Stage 3: Ai-Cinematic-Skill Upgrade -->
+  <rect x="44" y="266" width="792" height="82" rx="12" fill="#182234" stroke="#a855f7" stroke-width="1.5"/>
+  <rect x="60" y="291" width="136" height="32" rx="8" fill="url(#purpleGrad)"/>
+  <text x="128" y="312" text-anchor="middle" class="font pillW">Ai-Cinematic-Skill</text>
+  <text x="214" y="296" class="font title">③ 电影感升格与重度区块出词（注入演技、光学与物理锁）</text>
+  <text x="214" y="318" class="font sub">ACTING TASK 与 FACS 微表情 · 离散 FOV 与双对比切镜 · 60/30/10 变形宽银幕 · 格斗几何与物理因果链</text>
+  <text x="214" y="336" class="font sub" style="fill:#94a3b8;">支持一键切换：Seedance 2.5 英文重度区块 / 中文区块 / MiniMax H3 多模态格式 / 4 秒定格抽帧海报</text>
+
+  <line x1="440" y1="348" x2="440" y2="376" stroke="#c084fc" stroke-width="2" marker-end="url(#arrowPurple)"/>
+
+  <!-- Stage 4: Output & Triage -->
+  <rect x="44" y="380" width="792" height="66" rx="12" fill="#182234" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="60" y="397" width="136" height="32" rx="8" fill="url(#amberGrad)"/>
+  <text x="128" y="418" text-anchor="middle" class="font pill">平台出片与急救</text>
+  <text x="214" y="408" class="font title">④ Seedance 2.5 / MiniMax H3 出片 + 逐帧质检与止损</text>
+  <text x="214" y="429" class="font sub">遇到倒放 / 短句喃喃 / 幽灵第三只手 / 滑步 / 掉帧 → Take 五裁决 + 单变量外科修复 + 4 级止损阶梯</text>
+
+  <!-- Feedback Loop -->
+  <path d="M 836 413 L 892 413 Q 912 413 912 393 L 912 327 Q 912 307 892 307 L 844 307" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#arrowAmber)"/>
+  <rect x="866" y="340" width="78" height="44" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="905" y="359" text-anchor="middle" class="font loop">15 类翻车</text>
+  <text x="905" y="376" text-anchor="middle" class="font loop">单变量修词</text>
+</svg>

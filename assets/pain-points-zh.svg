@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1320"/>
+      <stop offset="100%" stop-color="#141c2b"/>
+    </linearGradient>
+    <style>
+      .font { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .h { font-size: 15px; font-weight: 700; fill: #f8fafc; }
+      .bad { font-size: 13px; font-weight: 700; fill: #f87171; }
+      .good { font-size: 13px; font-weight: 700; fill: #34d399; }
+      .desc { font-size: 12px; fill: #cbd5e1; }
+      .muted { font-size: 11px; fill: #94a3b8; }
+    </style>
+  </defs>
+  <rect width="960" height="326" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="324" rx="15" fill="none" stroke="#243045" stroke-width="1.5"/>
+
+  <text x="480" y="34" text-anchor="middle" class="font h">普通 AI 视频 4 大“假感”痛点 vs Ai-Cinematic-Skill 电影级解法</text>
+
+  <!-- Card 1 -->
+  <rect x="28" y="54" width="216" height="246" rx="12" fill="#182234" stroke="#2d3c56" stroke-width="1.2"/>
+  <text x="44" y="82" class="font bad">✗ 假演挤眉 · 死鱼眼</text>
+  <text x="44" y="106" class="font muted">写“愤怒/悲伤”只会浮夸做表情，</text>
+  <text x="44" y="123" class="font muted">眼神空洞，静默听众冻成雕像</text>
+  <line x1="44" y1="142" x2="228" y2="142" stroke="#2d3c56" stroke-width="1"/>
+  <text x="44" y="168" class="font good">✓ Meisner + FACS 肌肉锁</text>
+  <text x="44" y="192" class="font desc">行为≠情绪 + ACTING TASK，</text>
+  <text x="44" y="210" class="font desc">给眼神派任务、写中断重音，</text>
+  <text x="44" y="228" class="font desc">特写用 AU 编码与错峰波次。</text>
+  <rect x="44" y="254" width="184" height="28" rx="6" fill="#0f172a"/>
+  <text x="136" y="272" text-anchor="middle" class="font muted" style="fill:#c084fc;">像真演员在演潜台词</text>
+
+  <!-- Card 2 -->
+  <rect x="258" y="54" width="216" height="246" rx="12" fill="#182234" stroke="#2d3c56" stroke-width="1.2"/>
+  <text x="274" y="82" class="font bad">✗ 网大平光 · CG 塑料脸</text>
+  <text x="274" y="106" class="font muted">写了 cinematic / anamorphic，</text>
+  <text x="274" y="123" class="font muted">依然拍出手机广角平光美颜</text>
+  <line x1="274" y1="142" x2="458" y2="142" stroke="#2d3c56" stroke-width="1"/>
+  <text x="274" y="168" class="font good">✓ FOV 实证 + 60/30/10</text>
+  <text x="274" y="192" class="font desc">9 档离散 FOV + 物理虚化锚，</text>
+  <text x="274" y="210" class="font desc">垂直椭圆散景+同色拉丝眩光，</text>
+  <text x="274" y="228" class="font desc">逆光优先级锁与 4 属性材质。</text>
+  <rect x="274" y="254" width="184" height="28" rx="6" fill="#0f172a"/>
+  <text x="366" y="272" text-anchor="middle" class="font muted" style="fill:#38bdf8;">真实胶片光学质感</text>
+
+  <!-- Card 3 -->
+  <rect x="488" y="54" width="216" height="246" rx="12" fill="#182234" stroke="#2d3c56" stroke-width="1.2"/>
+  <text x="504" y="82" class="font bad">✗ 打斗绵软 · 隔空摸物</text>
+  <text x="504" y="106" class="font muted">写武术术语或“不要慢动作”，</text>
+  <text x="504" y="123" class="font muted">变成慢放体操、出拳打空气</text>
+  <line x1="504" y1="142" x2="688" y2="142" stroke="#2d3c56" stroke-width="1"/>
+  <text x="504" y="168" class="font good">✓ 正向几何 + 物理因果链</text>
+  <text x="504" y="192" class="font desc">零黑话三重打击锚点+受击向量，</text>
+  <text x="504" y="210" class="font desc">破节奏静止+紧景命中双切，</text>
+  <text x="504" y="228" class="font desc">5 步操作因果链与 Size-Ref 锁。</text>
+  <rect x="504" y="254" width="184" height="28" rx="6" fill="#0f172a"/>
+  <text x="596" y="272" text-anchor="middle" class="font muted" style="fill:#fbbf24;">拳拳到肉与物理可信</text>
+
+  <!-- Card 4 -->
+  <rect x="718" y="54" width="214" height="246" rx="12" fill="#182234" stroke="#2d3c56" stroke-width="1.2"/>
+  <text x="734" y="82" class="font bad">✗ 长片漂移 · 盲抽烧钱</text>
+  <text x="734" y="106" class="font muted">切镜糊脸、动作倒放、短句喃喃、</text>
+  <text x="734" y="123" class="font muted">长出第三只手，原词连抽十次</text>
+  <line x1="734" y1="142" x2="916" y2="142" stroke="#2d3c56" stroke-width="1"/>
+  <text x="734" y="168" class="font good">✓ Hell-Grind + 15 类急救</text>
+  <text x="734" y="192" class="font desc">灰底无头表/360°视频角色表，</text>
+  <text x="734" y="210" class="font desc">定格抽帧与 @staging_ 防渗色，</text>
+  <text x="734" y="228" class="font desc">单变量修复 + 4 级止损阶梯。</text>
+  <rect x="734" y="254" width="182" height="28" rx="6" fill="#0f172a"/>
+  <text x="825" y="272" text-anchor="middle" class="font muted" style="fill:#34d399;">长片级工业稳定出片</text>
+</svg>
