@@ -71,6 +71,12 @@ or color grade.
 ```
 *其他实用角色声明*：群演多样性用 `VARIETY reference`（多人排排站图采样，防克隆军团）；屏幕内嵌播放视频写 `1:1 lock, matches @video1` 并加屏幕玻璃反光物理描述。
 
+### 3.1b 跨镜物理痕迹分级防重置协议（治参考图“时光倒流”）
+当上一镜已产生不可逆物理变化（打翻咖啡、踹开门、淋湿头发、衣领撕裂、脸部血痕、消耗品变少），下一镜若直接挂载原始干净的 `@loc_` / `@char_` 底图，模型往往会按底图把画面重置回“完好无损”。按痕迹规模分级处理：
+- **微痕（单处水渍/碎屑/轻汗/已开的门）**：优先用**上镜尾帧作本镜首帧**，或在 `ACTIVE REFERENCES` 中显式声明覆写（如 `Take ONLY structure and materials from @loc_study; override its clean tabletop with the spilled coffee pooling near the left edge`）并正向写死当前痕迹位置。
+- **中痕（局部血渍/打翻大件家具/衣物明显弄脏）**：文本覆写 + 改用局部中近景避开干净底图全景覆盖；若同一痕迹连续重置 **2 次**，立刻升格为重痕处理，不再纯靠改词硬顶。
+- **重痕 / 跨多镜持续变更（全身湿透/大面积战损/场景破坏）**：严禁拿纯文本对抗干净底图，必须走 2.3 节**局部点修 + 蒙版贴回**派生独立版本号状态资产（如 `@loc_study_v2_broken`、`@char_hero_wet`），在后续镜头替换原底图挂载。
+
 ### 3.2 `GEO SPATIAL LAYOUT` 场景纯地图锁（治切镜瞬移）
 与 `ai-video-blocking` 中含人物位置的逐镜调度不同，**`GEO SPATIAL LAYOUT` 是全场所有镜头逐字共用的“纯环境平面图”（不写任何人物和动作）**：
 ```text
