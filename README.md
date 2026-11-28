@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-V1.0-blue?style=flat-square" alt="Version V1.0" />
+  <img src="https://img.shields.io/badge/Version-V1.1-blue?style=flat-square" alt="Version V1.1" />
   <img src="https://img.shields.io/badge/Seedance-2.5%20%2F%202.0-orange?style=flat-square" alt="Seedance 2.5 / 2.0" />
   <img src="https://img.shields.io/badge/Acting-Meisner%20%26%20FACS-purple?style=flat-square" alt="Acting Meisner & FACS" />
   <img src="https://img.shields.io/badge/Optics-FOV%20%26%20Anamorphic-green?style=flat-square" alt="Optics FOV & Anamorphic" />
@@ -20,7 +20,7 @@
 > [!IMPORTANT]
 > **🎬 双 Skill 导演全家桶｜相互配合，从“不穿帮”到“真电影感”**
 > - **① 基础空间闭环（先防穿帮）**：👉 **[Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking)** —— 负责空间地标、人物站位走位、180° 轴线、左右手 ↔ 画面左右换算、首帧验收与 Seedance / MiniMax H3 标准出词。
-> - **② 进阶电影感增强（本仓库）**：**Ai-Cinematic-Skill** —— 负责剧本 5 要素审计、Meisner 潜台词与 FACS 微表情、FOV 光学与 60/30/10 光色、硬核格斗物理、Hell-Grind 长片资产与 Seedance 15 类翻车急救。
+> - **② 进阶电影感增强（本仓库）**：**Ai-Cinematic-Skill** —— 负责剧本 5 要素审计、Meisner 潜台词与 FACS 微表情、FOV 光学与参考权威四律、密度预算与 JOB 切分、Hell-Grind 长片资产与 Seedance 19 类翻车急救。
 > - **一句话口诀**：怕穿帮（串位/越轴/换手）找 **[Ai-Video-Blocking](https://github.com/demon820308/Ai-Video-Blocking)**；嫌假（假演/平光/绵软打斗/长片漂移/疑难翻车）找 **Ai-Cinematic-Skill**。
 
 ---
@@ -35,10 +35,10 @@
 
 | 高频“AI 假感”痛点 | 普通提示词为什么解决不了 | `Ai-Cinematic-Skill` 的专业解法 |
 | :--- | :--- | :--- |
-| **假演与死鱼眼** | 写“他很愤怒/悲伤”，模型只会挤眉弄眼；静默听众直接冻成雕像 | **Meisner 行为≠情绪 + `ACTING TASK` + FACS 肌肉编码**：给眼神派具体任务、写手头活儿（Business）与中断重音、群戏 0.3–0.5s 错峰反应 |
-| **网大平光与塑料质感** | 写 `cinematic / anamorphic / strong blur`，模型仍出手机广角平光脸 | **离散 FOV 度数 + 变形宽银幕物理实证 + 60/30/10 配额**：锁定垂直椭圆散景、同色拉丝眩光、逆光曝光优先级与 4 属性去塑料材质 |
-| **打斗绵软与隔空摸物** | 写武术黑话或“不要慢动作/不要高踢”，反而召唤出慢动作体操与打空气 | **零黑话正向几何 + 三重打击锚点 + 5 步因果链**：日常动作视觉锚 + 接触部位 + 靶点受击向量 + `FIGHT STYLE LOCK` + 紧景命中双切 |
-| **长片漂移与疑难翻车** | 切几镜就糊脸变人、动作演完突然倒放、短台词乱嘀咕、盲目连抽烧钱 | **Hell-Grind 资产法 + 15 类翻车处方 + 止损阶梯**：灰底无头三视图、360° 视频角色表、定格视频抽帧、`@staging_` 三层防渗色与单变量止损 |
+| **假演与死鱼眼** | 写“他很愤怒/悲伤”，模型只会挤眉弄眼；静默听众直接冻成雕像 | **Meisner 行为≠情绪 + Moment & Attention + 0–5 量表 + FACS 肌肉编码**：给眼神派具体任务、AU 分工律（嘴说词眼演戏）、亚洲角色禁用抿嘴改喉结/下颌、写手头活儿与群像错峰 |
+| **网大平光与塑料质感** | 写 `cinematic / anamorphic / strong blur`，或强场景参考时正文又写光导致面部额外打亮 | **离散 FOV 度数 + 变形宽银幕物理实证 + 60/30/10 配额 + 参考权威四律**：强场景参考下启用光源权威块 + 正文光沉默律，四宫格封死棚拍灰底与柔光 |
+| **打斗绵软与隔空摸物** | 写武术黑话、并发动作塞爆或把打斗物理与微表情混装一条 | **零黑话正向几何 + 密度预算与 JOB 切分律 + 5 步因果链**：并发事件文戏≤3/打斗≤5、`NEGATIVE < 8`、物理与微表演拆条生成 |
+| **长片漂移与疑难翻车** | 切几镜就糊脸变人、动作演完突然倒放、正文引号被念出、盲目连抽烧钱 | **Hell-Grind 资产卡片 + 19 类翻车处方 + 止损阶梯**：灰底无头三视图、360° 视频角色表、定格视频抽帧、`@staging_` 三层防渗色与单变量止损 |
 
 ---
 
